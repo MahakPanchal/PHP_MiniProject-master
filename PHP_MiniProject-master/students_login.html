@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Student Login</title>
+
+    <link rel="stylesheet" href="./css/style.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <center>
+            <h1 style="border: 1px solid blueviolet; color: rgb(87, 48, 48); background-color: rgb(235, 162, 66);">
+                Student
+                Management
+                System</h1>
+        </center>
+        <br /><br />
+        <center>
+            <h2 style="text-decoration: underline;">Student Login</h2>
+        </center>
+
+        <form action="students_auth.php" method="POST">
+
+            <input type="email" name="email" placeholder="Enter Email" required>
+
+            <input type="password" name="password" placeholder="Enter Password" required>
+
+            <button type="submit">
+                Login
+            </button>
+
+        </form>
+
+        <br>
+
+        <p>
+            New student?
+
+            <a href="index.html">
+                Register Student
+            </a>
+        </p>
+
+    </div>
+
+</body>
+
+</html>
